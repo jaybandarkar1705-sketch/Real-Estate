@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --estora-charcoal: #151515;
+  --estora-ivory: #f5f1e9;
+  --estora-ivory-light: #faf8f3;
+  --estora-gold: #c7a66a;
+  --estora-gold-dark: #a48449;
+  --estora-beige: #d8ccba;
+  --estora-white: #ffffff;
+  --estora-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    background-color: var(--estora-ivory-light);
+    color: var(--estora-charcoal);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: var(--estora-ivory-light);
+    color: var(--estora-charcoal);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-editorial {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    letter-spacing: -0.015em;
+  }
+}
+
+@layer utilities {
+  .editorial-eyebrow {
+    @apply text-[11px] uppercase tracking-[0.26em] font-semibold text-gold-dark;
+  }
+
+  .editorial-container {
+    @apply mx-auto w-full max-w-[1340px] px-4 sm:px-8 lg:px-14;
+  }
+
+  .luxury-hairline {
+    @apply border-[#E6DFD3];
+  }
+}
+
+/* Subtle light architectural scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #faf8f3;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cfc6b6;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a48449;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
